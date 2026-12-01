@@ -778,7 +778,7 @@ if(f){
   if(!val('f-name')||!/.+@.+\..+/.test(val('f-email'))||!val('f-msg')){s.textContent='Indique su nombre, un correo electrónico válido y un mensaje breve.';s.className='status err';return;}
   btn.disabled=true;btn.textContent='Enviando';s.textContent='';s.className='status';
   fetch('https://formsubmit.co/ajax/contact@thomdigital.org',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-   body:JSON.stringify({name:val('f-name'),email:val('f-email'),service:val('f-what')||'Not chosen',link:val('f-link')||'None',message:val('f-msg'),_subject:'New enquiry from thomdigital.org',_replyto:val('f-email'),_template:'table',_captcha:'false'})})
+   body:JSON.stringify({name:val('f-name'),email:val('f-email'),service:val('f-what')||'Not chosen',link:val('f-link')||'None',message:val('f-msg'),_subject:'New enquiry from thomdigital.org',_replyto:val('f-email'),_template:'table',_captcha:'false',_autoresponse:'Gracias por escribir a Thom Digital. Recibimos su mensaje y le responderemos por correo electrónico en un plazo de 24 horas.'})})
   .then(function(r){return r.json();}).then(function(d){
    if(d&&(d.success===true||d.success==='true')){f.reset();try{dataLayer.push({event:'generate_lead',form_id:'contact'});}catch(x){}btn.textContent='Enviado';s.textContent='Gracias. Hemos recibido su mensaje y responderemos por correo electrónico.';s.className='status ok';}
    else{throw new Error('x');}
