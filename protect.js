@@ -17,4 +17,10 @@ document.addEventListener('dragstart',function(e){if(!allowed(e.target))e.preven
  var s=window.getSelection&&window.getSelection();
  if(s&&s.rangeCount&&allowed(s.anchorNode)&&allowed(s.focusNode))return;
  e.preventDefault();})});
+
+/* Videos: hide the Download, Picture in picture and cast options in the player menu. */
+function lock(v){try{v.setAttribute('controlsList','nodownload noremoteplayback');v.setAttribute('disablePictureInPicture','');v.setAttribute('disableRemotePlayback','');v.disablePictureInPicture=true;}catch(e){}}
+function lockAll(r){(r||document).querySelectorAll('video').forEach(lock)}
+lockAll();document.addEventListener('DOMContentLoaded',function(){lockAll()});
+try{new MutationObserver(function(m){m.forEach(function(x){x.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==='VIDEO')lock(n);else if(n.querySelectorAll)lockAll(n)})})}).observe(document.documentElement,{childList:true,subtree:true})}catch(e){}
 })();
