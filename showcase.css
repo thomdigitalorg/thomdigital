@@ -1,0 +1,53 @@
+/* Books we've worked on + per-author proof (generated blocks; see tools/build_books.py) */
+.bk-list{display:grid;gap:32px}
+.bk{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:36px;align-items:start;padding:28px;background:var(--white);border:1px solid var(--line);border-radius:14px}
+.bk-cover{display:block;border-radius:6px;overflow:hidden;box-shadow:0 8px 24px rgba(26,26,26,.18)}
+.bk-cover img{display:block;width:100%;height:auto}
+.bk-body{min-width:0}
+.bk-body h3{font-size:clamp(1.5rem,2.4vw,2rem);margin:0 0 12px}
+.bk-by{display:flex;align-items:center;gap:12px;margin:0 0 16px}
+.bk-by img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none}
+.bk-by span{color:var(--muted)}
+.bk-by a{font-weight:600}
+.bk-about{margin:0 0 16px;max-width:62ch}
+.bk-did{margin:0 0 22px;max-width:62ch;padding-left:14px;border-left:3px solid var(--gold,#ffc300)}
+.bk-did strong{display:block;margin-bottom:4px}
+.bk-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.bk-actions .more{font-weight:600}
+.pgroup .sub-h+.gallery,.pgroup .mini-h+.gallery{margin-top:0}
+.proof-quote .fig img{height:auto;max-height:340px}
+@media (max-width:700px){.bk{grid-template-columns:1fr;padding:20px;gap:22px}.bk-cover{max-width:220px}}
+
+/* Case study (Proof page) */
+.cs{background:var(--night,#1a1033);color:#fff;padding-block:clamp(64px,8vw,112px)}
+.cs-head{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.cs-cover{display:block;border-radius:6px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08)}
+.cs-cover img{display:block;width:100%;height:auto}
+.cs-kicker{margin:0 0 10px;font-size:.9rem;color:var(--gold,#ffc300);letter-spacing:.04em}
+.cs h2{color:#fff;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.08;margin:0 0 18px}
+.cs-by{display:flex;align-items:center;gap:12px;margin:0 0 18px;color:rgba(255,255,255,.78)}
+.cs-by img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.2)}
+.cs-did{max-width:60ch;margin:0 0 24px;color:rgba(255,255,255,.88);font-size:1.05rem;line-height:1.6}
+.cs-facts{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-block:1px solid rgba(255,255,255,.18)}
+.cs-facts li{padding:18px 14px 18px 0;display:flex;flex-direction:column;gap:4px}
+.cs-facts li+li{padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}
+.cs-facts b{font-family:Poppins,Inter,sans-serif;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1;color:var(--gold,#ffc300);font-weight:700}
+.cs-facts span{font-size:.85rem;color:rgba(255,255,255,.75);line-height:1.35}
+.cs-h{color:#fff;font-size:1.25rem;margin:clamp(48px,6vw,72px) 0 20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)}
+.cs .fig{position:relative;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);border-radius:12px;overflow:hidden}
+.cs .fig button{background:#fff}
+.cs .fig img{height:auto;max-height:520px;object-fit:contain}
+.cs .fig figcaption{color:rgba(255,255,255,.78);font-size:.88rem}
+.cs-tag{position:absolute;z-index:2;top:12px;left:12px;background:var(--gold,#ffc300);color:#1a1a1a;font-weight:700;font-size:.8rem;padding:4px 12px;border-radius:999px}
+.cs-quote{max-width:860px}
+.cs-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.cs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.cs-grid .fig:first-child{grid-column:1/-1}
+.cs-video{display:flex;justify-content:center}
+.cs-video .vslots{width:min(100%,340px);margin:0}
+.cs-video .vslot{background:#000;border-radius:28px;padding:10px;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.14)}
+.cs-video .vslot video{width:100%;aspect-ratio:9/16;object-fit:contain;background:#000;border-radius:20px;display:block}
+.cs-video .vt{color:rgba(255,255,255,.78);padding:12px 8px 4px;font-size:.88rem}
+.cs-video .vt strong{display:block;color:#fff}
+@media (max-width:820px){.cs-head{grid-template-columns:1fr}.cs-cover{max-width:200px}.cs-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.cs-facts li:nth-child(3){padding-left:0;border-left:0}.cs-facts li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.18)}.cs-two,.cs-grid{grid-template-columns:1fr}}
+.cs-video .vt span{color:rgba(255,255,255,.82)}

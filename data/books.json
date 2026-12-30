@@ -1,0 +1,139 @@
+{
+ "books": [
+  {
+   "id": "unintended-king",
+   "title": "The Unintended King",
+   "author": "Donald Bennett",
+   "author_url": "https://www.amazon.com.au/Don-Bennett/e/B00R3MUWUG/ref=aufs_dp_fta_an_dsk",
+   "amazon_url": "https://www.amazon.com.au/dp/B0FCDL54V5",
+   "amazon_store": "Amazon Australia",
+   "cover": "/img/book-the-unintended-king.jpg",
+   "photo": "/img/author-donald-bennett.jpg",
+   "proof_anchor": "unintended-king",
+   "proof": {
+    "review": {
+     "img": "/img/proof-don-email.jpg",
+     "date": {
+      "en": "December 28, 2026",
+      "fr": "28 décembre 2026",
+      "es": "28 de diciembre de 2026",
+      "pt": "28 de dezembro de 2026"
+     }
+    },
+    "before": "/img/proof-don-before.jpg",
+    "after": "/img/proof-don-after.jpg",
+    "description": "/img/proof-don-description.jpg",
+    "author_page": "/img/proof-don-author-page.jpg",
+    "categories": "/img/proof-don-categories.jpg",
+    "keywords": "/img/proof-don-keywords.jpg",
+    "submitted": "/img/proof-don-submitted.jpg"
+   },
+   "about": {
+    "en": "A historical novel of sibling rivalry, treachery and love in the Kingdom of Bavaria, from 1845 to 1867.",
+    "fr": "Un roman historique de rivalité fraternelle, de trahison et d'amour dans le royaume de Bavière, de 1845 à 1867.",
+    "es": "Una novela histórica de rivalidad entre hermanos, traición y amor en el reino de Baviera, de 1845 a 1867.",
+    "pt": "Um romance histórico de rivalidade entre irmãos, traição e amor no reino da Baviera, de 1845 a 1867."
+   },
+   "did": {
+    "en": "We rewrote the Amazon description, keywords and categories, put the full book on Kindle in place of the first chapters, and updated the author page.",
+    "fr": "Nous avons réécrit la description, les mots-clés et les catégories sur Amazon, mis le livre complet sur Kindle à la place des premiers chapitres, et mis à jour la page auteur.",
+    "es": "Reescribimos la descripción, las palabras clave y las categorías en Amazon, pusimos el libro completo en Kindle en lugar de los primeros capítulos y actualizamos la página de autor.",
+    "pt": "Reescrevemos a descrição, as palavras-chave e as categorias na Amazon, pusemos o livro completo no Kindle no lugar dos primeiros capítulos e atualizámos a página de autor."
+   },
+   "proof_text": {
+    "review": {
+     "en": "Message from Donald Bennett, author of The Unintended King, {date}. Email address blurred.",
+     "fr": "Message de Donald Bennett, auteur de The Unintended King, {date}. Adresse e-mail floutée.",
+     "es": "Mensaje de Donald Bennett, autor de The Unintended King, {date}. Dirección de correo difuminada.",
+     "pt": "Mensagem de Donald Bennett, autor de The Unintended King, {date}. Endereço de e-mail desfocado."
+    },
+    "before": {
+     "en": "The Kindle page on Amazon Australia before: a one-line description and the first chapters only.",
+     "fr": "La page Kindle sur Amazon Australie avant : une description d'une ligne et seulement les premiers chapitres.",
+     "es": "La página Kindle en Amazon Australia antes: una descripción de una línea y solo los primeros capítulos.",
+     "pt": "A página Kindle na Amazon Austrália antes: uma descrição de uma linha e só os primeiros capítulos."
+    },
+    "after": {
+     "en": "The same store after: the new description and the full 346-page Kindle edition.",
+     "fr": "La même boutique après : la nouvelle description et l'édition Kindle complète de 346 pages.",
+     "es": "La misma tienda después: la nueva descripción y la edición Kindle completa de 346 páginas.",
+     "pt": "A mesma loja depois: a nova descrição e a edição Kindle completa de 346 páginas."
+    },
+    "categories": {
+     "en": "The three Amazon categories set in KDP for the Kindle edition.",
+     "fr": "Les trois catégories Amazon définies dans KDP pour l'édition Kindle.",
+     "es": "Las tres categorías de Amazon definidas en KDP para la edición Kindle.",
+     "pt": "As três categorias da Amazon definidas no KDP para a edição Kindle."
+    },
+    "keywords": {
+     "en": "The seven keywords set in KDP.",
+     "fr": "Les sept mots-clés définis dans KDP.",
+     "es": "Las siete palabras clave definidas en KDP.",
+     "pt": "As sete palavras-chave definidas no KDP."
+    },
+    "description": {
+     "en": "The rewritten description on the Kindle page, next to the Kindle, paperback and Kindle Unlimited options.",
+     "fr": "La description réécrite sur la page Kindle, à côté des options Kindle, broché et Kindle Unlimited.",
+     "es": "La descripción reescrita en la página Kindle, junto a las opciones Kindle, tapa blanda y Kindle Unlimited.",
+     "pt": "A descrição reescrita na página Kindle, junto das opções Kindle, brochura e Kindle Unlimited."
+    },
+    "author_page": {
+     "en": "The author page on Amazon after the update, with the new bio and photo.",
+     "fr": "La page auteur sur Amazon après la mise à jour, avec la nouvelle biographie et la photo.",
+     "es": "La página de autor en Amazon tras la actualización, con la nueva biografía y la foto.",
+     "pt": "A página de autor na Amazon após a atualização, com a nova biografia e a foto."
+    },
+    "submitted": {
+     "en": "The corrected Kindle file, submitted to Amazon.",
+     "fr": "Le fichier Kindle corrigé, envoyé à Amazon.",
+     "es": "El archivo Kindle corregido, enviado a Amazon.",
+     "pt": "O ficheiro Kindle corrigido, enviado à Amazon."
+    }
+   },
+   "genre": {
+    "en": "Historical fiction",
+    "fr": "Roman historique",
+    "es": "Novela histórica",
+    "pt": "Romance histórico"
+   },
+   "facts": [
+    [
+     "19",
+     {
+      "en": "chapters now on Kindle",
+      "fr": "chapitres maintenant sur Kindle",
+      "es": "capítulos ahora en Kindle",
+      "pt": "capítulos agora no Kindle"
+     }
+    ],
+    [
+     "346",
+     {
+      "en": "Kindle pages",
+      "fr": "pages Kindle",
+      "es": "páginas en Kindle",
+      "pt": "páginas no Kindle"
+     }
+    ],
+    [
+     "3",
+     {
+      "en": "Amazon categories",
+      "fr": "catégories Amazon",
+      "es": "categorías de Amazon",
+      "pt": "categorias da Amazon"
+     }
+    ],
+    [
+     "7",
+     {
+      "en": "keywords",
+      "fr": "mots-clés",
+      "es": "palabras clave",
+      "pt": "palavras-chave"
+     }
+    ]
+   ]
+  }
+ ]
+}

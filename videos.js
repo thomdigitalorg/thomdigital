@@ -16,5 +16,6 @@ window.TD_VIDEOS = {
   "proof-video-1": { title: "Order notification, morning", src: "/video/sales-notification-1.mp4", poster: "/video/sales-notification-1.jpg", caption: "A new Shopify order notification on a store we run.", youtube: "" },
   "proof-video-2": { title: "Orders arriving back to back", src: "/video/sales-notification-2.mp4", poster: "/video/sales-notification-2.jpg", caption: "Two new orders within minutes of each other.", youtube: "" },
   "proof-video-3": { title: "Order notification and order detail", src: "/video/sales-notification-3.mp4", poster: "/video/sales-notification-3.jpg", caption: "A single order notification and the order screen behind it.", youtube: "" },
+  "don-books": { title: "Donald Bennett and his books", src: "/video/donald-bennett-books.mp4", poster: "/video/donald-bennett-books.jpg", caption: "A short video made for Donald's Facebook page, shown with his permission.", youtube: "" },
   "contact-assessment": { title: "How the free assessment works", src: "", youtube: "", poster: "", caption: "" }
 };
